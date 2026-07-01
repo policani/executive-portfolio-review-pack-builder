@@ -34,6 +34,27 @@ Executives usually do not need more status narration. They need a decision-ready
 
 This module exists to separate executive signal from status theater.
 
+## July 2026 positioning update
+
+Customer-language research confirmed that this module should sell the supported
+executive decision, not the deck-building mechanics. The audience is asking for
+a consistent review story that shows what leaders need to start, stop, sequence,
+fund, defer, escalate, or carry forward.
+
+Lead with:
+
+- decision agenda before status summary;
+- what changed since the last review;
+- blocked or stalled work with options and consequences;
+- capacity pressure and sequencing implications;
+- sponsor asks, follow-up owners, and unresolved handoffs;
+- explicit weak-signal flags when updates are stale, unsupported, ownerless, or
+  missing options.
+
+The module is structurally strong. The improvement target is tighter public copy
+and examples that make executive decisions, tradeoffs, and follow-through more
+obvious than the act of producing a pack.
+
 ## Who this is for
 
 - PMO and EPMO leaders
